@@ -1,6 +1,6 @@
-## Welcome to the Robots.txt-Parser-Class wiki!
+## Roadmap
 
-#### Roadmap
+### Future features
 - Robots.txt fetcher
   - Provide the full URL to check
     - Follow any redirects in case of different hosts
