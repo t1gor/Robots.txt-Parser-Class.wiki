@@ -1,5 +1,10 @@
-* [**Googles Robots.txt Specifications**](https://developers.google.com/webmasters/control-crawl-index/docs/robots_txt)
+* [**Google's Robots.txt Specifications**](https://developers.google.com/webmasters/control-crawl-index/docs/robots_txt)
   * Full support as of [version 0.1](https://github.com/t1gor/Robots.txt-Parser-Class/releases/tag/v0.1.0)
+
+* [**Google's Robots meta tag and X-Robots-Tag HTTP header specifications**](https://developers.google.com/webmasters/control-crawl-index/docs/robots_meta_tag)
+  * Unsupported
+    * Unsupported: ````<META>```` tags ([Link](https://developers.google.com/webmasters/control-crawl-index/docs/robots_meta_tag#using-the-robots-meta-tag))
+    * Unsupported: ````X-Robots-Tag```` HTTP header ([Link](https://developers.google.com/webmasters/control-crawl-index/docs/robots_meta_tag#using-the-x-robots-tag-http-header))
 
 * [**The Web Robots Pages**](http://www.robotstxt.org/)
   * Partial support
