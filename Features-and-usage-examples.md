@@ -32,7 +32,7 @@ $array = $parser->getSitemaps();
 More info: https://en.wikipedia.org/wiki/Sitemaps
 ## Advanced features
 #### Crawl-delay
-This is recommended for high-traffic crawlers
+This is highly recommended for high-traffic crawlers
 ````php
 $delay = $parser->getDelay($useragent);
 ````
@@ -49,6 +49,11 @@ Also, if you want to get the delay specified in a unofficial directive, for exam
 ````php
 $delay = $parser->getDelay($useragent, 'cache-delay');
 ````
+#### Host directive
+Some webpages has mirrors, to deal with them, you'll probably want to use the Host directive (where available). That way you can make sure you crawl the host only, while ignoring any duplicate content.
+````php
+$mainHost = $parser->getHost();
+````
 #### Export rules
 If you ever want to export the rules as an array, here is how:
 ````php
@@ -62,6 +67,11 @@ $rules = $parser->getRules($useragent);
 #### Export the robots.txt content
 ````php
 $content = $parser->getContent();
+````
+#### Troubleshooting for developers
+In case you discover any problems, or simply need to validate the result of the statements, just activate Validation mode. It is made for testing purposes only, and is generally not needed, unless you're making changes or testing some unstable code.
+````php
+$parser->enterValidationMode(true);
 ````
 ## Get started with this sample code
 Copy paste this, and you have everything you'll need to get started
