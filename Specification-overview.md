@@ -20,4 +20,3 @@
     * Unsupported: ````<META>```` tags ([Link](https://yandex.com/support/webmaster/controlling-robot/html.xml#metatags))
     * Unsupported: ````<noindex>```` tags ([Link](https://yandex.com/support/webmaster/controlling-robot/html.xml#noindex))
     * Unsupported: Attribute ````rel="nofollow"```` of the ````<a>```` tag ([Link](https://yandex.com/support/webmaster/controlling-robot/html.xml#nofollow))
-    * Obsolete: ````Host```` directive ([Link](https://yandex.com/support/webmaster/controlling-robot/robots-txt.xml#host))
