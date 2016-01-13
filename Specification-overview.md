@@ -1,3 +1,19 @@
+## Summary
+* **Robots.txt**
+  - [x] [Google's Robots.txt Specifications](https://developers.google.com/webmasters/control-crawl-index/docs/robots_txt)
+  - [x] [The Web Robots Pages](http://www.robotstxt.org/)
+  - [x] [W3C Recommendation](http://www.w3.org/TR/html4/appendix/notes.html)
+  - [ ] [Yandex](https://yandex.com/support/webmaster/controlling-robot/robots-txt.xml)
+* **HTML tags**
+  - [ ] [Google's Robots meta tag and X-Robots-Tag HTTP header specifications](https://developers.google.com/webmasters/control-crawl-index/docs/robots_meta_tag)
+  - [ ] [The Web Robots Pages](http://www.robotstxt.org/)
+  - [ ] [W3C Recommendation](http://www.w3.org/TR/html4/appendix/notes.html)
+  - [ ] [Yandex](https://yandex.com/support/webmaster/controlling-robot/robots-txt.xml)
+* **HTTP header**
+  - [ ] [Google's Robots meta tag and X-Robots-Tag HTTP header specifications](https://developers.google.com/webmasters/control-crawl-index/docs/robots_meta_tag)
+
+## Details
+
 * [**Google's Robots.txt Specifications**](https://developers.google.com/webmasters/control-crawl-index/docs/robots_txt)
 
   Supported
