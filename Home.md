@@ -1,7 +1,7 @@
 ## Roadmap
 
 ### Future features
-- Full specification support ([wiki](https://github.com/t1gor/Robots.txt-Parser-Class/wiki/Specification-overview))
+- Full specification support ([wiki](https://github.com/t1gor/Robots.txt-Parser-Class/wiki/Specifications))
   - ````X-Robots-Tag```` HTTP header
   - ````<META>```` tags
   - ````<noindex>```` tags
