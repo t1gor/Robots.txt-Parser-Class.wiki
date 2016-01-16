@@ -68,11 +68,6 @@ $rules = $parser->getRules($useragent);
 ````php
 $content = $parser->getContent();
 ````
-#### Troubleshooting for developers
-In case you discover any problems, or simply need to validate the result of the statements, just activate Validation mode. It is made for testing purposes only, and is generally not needed, unless you're making changes or testing some unstable code.
-````php
-$parser->enterValidationMode(true);
-````
 ## Get started with this sample code
 Copy paste this, and you have everything you'll need to get started
 ````php
