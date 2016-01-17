@@ -9,8 +9,8 @@
 - Tools for 3rd party
   - Extensive ````Clean-Param```` multi-URL parser, for maximum support
 - Robots.txt fetcher
+  - Automatically download the correct robots.txt
   - Follow any redirects in case of different hosts
-  - Using cURL or GuzzleHttp
   - Enhanced encoding detector and converter
 - Caching system
   - Keep the robots.txt files for up to 24 hours, possibly longer in case of HTTP 5xx
