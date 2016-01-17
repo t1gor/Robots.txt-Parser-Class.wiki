@@ -6,11 +6,11 @@
   - ````<META>```` tags
   - ````<noindex>```` tags
   - Attribute ````rel="nofollow"```` of the ````<a>```` tag
-  - ````Clean-param```` directive
+- Tools for 3rd party
+  - Extensive ````Clean-Param```` multi-URL parser, for maximum support
 - Robots.txt fetcher
-  - Provide the full URL to check
-    - Follow any redirects in case of different hosts
+  - Follow any redirects in case of different hosts
   - Using cURL or GuzzleHttp
   - Enhanced encoding detector and converter
 - Caching system
-  - Keep the robots.txt files for up to 24 hours
+  - Keep the robots.txt files for up to 24 hours, possibly longer in case of HTTP 5xx
