@@ -64,6 +64,10 @@ $rules = $parser->getRules('mySimpleBot');
 ````php
 $content = $parser->getContent();
 ````
+#### Get the log
+````php
+$log = $parser->getLog();
+````
 ## Get started with this sample code
 Copy paste this, and you have everything you'll need to get started
 ````php
