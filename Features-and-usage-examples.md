@@ -13,48 +13,6 @@ if ($parser->isDisallowed('/path/to/page.html')) {
 	// Crawl of /path/to/page.html is Disallowed
 }
 ````
-# All in one
-### One check to master them all.
-All you need is ````checkURLs````.
-````php
-$multi = $parser->checkURLs($urlArray, $userAgent);
-
-// Returns an array with the following:
-$multi[$url]['signal'] //string: 'allow'|'disallow'|'duplicate'
-$multi[$url]['allow'] //bool: true|false
-$multi[$url]['disallow'] //bool: true|false
-$multi[$url]['duplicate'] //bool: true|false 
-$multi[$url]['crawl-delay'] //int|float
-$multi[$url]['cache-delay'] //int|float
-````
-You may then do this simple trick:
-````php
-switch ($multi[$url]['signal']) {
-	case 'allow':
-		// Allowed in
-		break;
-	case 'duplicate':
-		// Is duplicate, but still allowed in
-		break;
-	case 'disallow':
-		// Not allowed in
-}
-$multi[$url][''] //: 
-````
-### Get the details for this host
-This can be done using ````getDetails````
-````php
-$details = $this->getDetails($userAgent)
-
-// Returns an array with the following:
-$details['user-agent'] //string - The closest matching User-Agent from the robots.txt file.
-$details['crawl-delay'] //int|float
-$details['cache-delay'] //int|float
-$details['host'] //string
-$details['sitemap'] //array
-$details['clean-param'] //array
-$details['http-status-code'] //int
-````
 # Basic features
 ### HTTP status code
 If you know the HTTP status code of the robots.txt file, input it here, otherwise simply skip it.
