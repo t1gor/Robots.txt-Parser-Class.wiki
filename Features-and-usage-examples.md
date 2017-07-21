@@ -73,19 +73,19 @@ foreach ($cleanParam as $path => $paramArray) {
 ````
 ### Export rules
 If you ever want to export the rules as an array, here is how:
-````php
+```php
 // Rules for all userAgents
 $rules = $parser->getRules();
-````
-````php
+```
+```php
 // Rules for a specific useragent
 $rules = $parser->getRules('mySimpleBot');
-````
+```
 ### Export the robots.txt content
-````php
+```php
 $content = $parser->getContent();
-````
+```
 ### Get the log
-````php
+```php
 $log = $parser->getLog();
-````
+```
