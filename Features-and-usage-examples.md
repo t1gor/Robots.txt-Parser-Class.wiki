@@ -54,23 +54,23 @@ if ($parser->getDelay() > 0) {
 ````
 ### Host directive
 Some webpages has mirrors, to deal with them, you'll probably want to use the Host directive (where available). That way you can make sure you crawl the host only, while ignoring any duplicate content.
-````php
+```php
 $mainHost = $parser->getHost();
-````
+```
 ### Clean-Param directive
 Export an array of dynamic parameters that do not affect the content (e.g. identifiers of sessions, users, referrers etc.). [Learn more](https://yandex.com/support/webmaster/controlling-robot/robots-txt.xml#clean-param)
-````php
+```php
 $cleanParam = $parser->cleanParam();
-````
+```
 You can then parse it using:
-`````php
+```php
 foreach ($cleanParam as $path => $paramArray) {
 	foreach ($paramArray as $param) {
 		// $param - URL parameter
 		// $path - URL path prefix
 	}
 }
-````
+```
 ### Export rules
 If you ever want to export the rules as an array, here is how:
 ```php
